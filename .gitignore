@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Distribution
+*.whl
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights (large binary files - optional: remove if you want to include them)
+# *.h5
+# *.pkl
+# *.model
+
+# Logs
+*.log
+logs/
+
+# Data (optional: uncomment if data is large)
+# data/
+
+# Node
+node_modules/
+npm-debug.log*
